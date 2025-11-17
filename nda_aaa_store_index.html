@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NDAAAA STORE</title>
+  <meta name="description" content="NDAAAA STORE - Toko Online" />
+  <style>
+    :root{
+      --bg:#0b0f12; /* very dark */
+      --card:#0f1720;
+      --muted:#9aa5b1;
+      --accent:#10b981; /* green accent for WA */
+      --glass: rgba(255,255,255,0.03);
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;color:#e6eef3;background:linear-gradient(180deg,var(--bg),#081018);min-height:100vh}
+    .container{max-width:1100px;margin:36px auto;padding:0 20px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,#111827,#0b1220);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);font-size:20px;box-shadow:0 6px 18px rgba(0,0,0,0.6)}
+    h1{font-size:20px;margin:0}
+    p.lead{margin:0;color:var(--muted)}
+
+    .contact{display:flex;flex-direction:column;align-items:flex-end}
+    .wa-btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(90deg,#0f766e,var(--accent));color:#031016;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600;box-shadow:0 6px 18px rgba(16,185,129,0.12)}
+    .wa-btn svg{width:18px;height:18px;filter:drop-shadow(0 2px 6px rgba(0,0,0,0.4))}
+
+    .hero{margin:28px 0;padding:22px;background:var(--glass);border-radius:12px;display:flex;gap:20px;align-items:center}
+    .hero .left{flex:1}
+    .hero h2{margin:0 0 6px 0;font-size:26px}
+    .hero p{margin:0;color:var(--muted)}
+    .hero .cta{margin-top:12px}
+
+    .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin-top:18px}
+    .card{background:linear-gradient(180deg,var(--card),#08121a);border-radius:12px;padding:12px;border:1px solid rgba(255,255,255,0.03)}
+    .thumb{width:100%;height:160px;border-radius:8px;background:linear-gradient(90deg,#0b1220,#071018);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px}
+    .product-title{margin:10px 0 6px 0;font-weight:600}
+    .price{color:var(--accent);font-weight:700}
+
+    footer{margin:40px 0 60px 0;color:var(--muted);text-align:center}
+
+    /* floating WA button bottom-right */
+    .fab-wa{position:fixed;right:18px;bottom:18px;background:var(--accent);width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(16,185,129,0.18);z-index:999}
+    .fab-wa a{display:block;width:100%;height:100%;border-radius:50%;align-items:center;justify-content:center;display:flex;text-decoration:none;color:#02120f}
+
+    @media (max-width:640px){header{flex-direction:column;align-items:flex-start}.contact{align-items:flex-start}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">N</div>
+        <div>
+          <h1>NDAAAA STORE</h1>
+          <p class="lead">Toko online — cepat &amp; aman</p>
+        </div>
+      </div>
+
+      <div class="contact">
+        <div style="font-size:12px;color:var(--muted)">Hubungi kami via WA</div>
+        <a class="wa-btn" href="https://wa.me/62881026984380?text=Halo%20NDAAAA%20Store" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.472-.148-.672.15-.199.297-.768.967-.942 1.166-.173.199-.347.223-.644.075-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.654-2.058-.173-.297-.018-.458.13-.606.134-.133.298-.347.447-.52.149-.174.199-.298.298-.497.099-.198.05-.372-.025-.52-.075-.148-.672-1.618-.922-2.218-.242-.583-.487-.504-.672-.513l-.573-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487 3 .67 3.518.598 4.2.567.198-.017.623-.101.897-.201.274-.1.884-.362 1.01-.712.124-.35.124-.65.087-.712-.037-.062-.135-.099-.298-.149z" fill="#02120f"/></svg>
+          +62 881-0269-84380
+        </a>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="left">
+        <h2>Selamat datang di NDAAAA STORE</h2>
+        <p> Klik tombol WA untuk bertanya atau pesan langsung.</p>
+        <div class="cta"><a class="wa-btn" href="https://wa.me/62881026984380?text=Halo%20NDAAAA%20Store" target="_blank">Chat via WhatsApp</a></div>
+      </div>
+      <div style="width:220px;display:flex;align-items:center;justify-content:center">
+        <div style="width:180px;height:120px;border-radius:10px;background:linear-gradient(135deg,#071018,#0b1420);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px;padding:10px;text-align:center">-<br> -</div>
+      </div>
+    </section>
+
+    <h3 style="color:#d8e9ef;margin-top:8px">Produk Pilihan</h3>
+    <div class="gallery">
+      <!-- sample product cards -->
+      <div class="card">
+        <div class="thumb"<<a href="https://freeimage.host/i/fJzmU2S"><img src="https://iili.io/fJzmU2S.md.jpg" alt="fJzmU2S.md.jpg" border="0"></a></div>
+        <div class="product-title">ACC FULL UNLOCK CPM 2</div>
+        <div class="price">RP 70.000</div>
+      </div>
+
+      <div class="card">
+        <div class="thumb">-</div>
+        <div class="product-title">-</div>
+        <div class="price">-</div>
+      </div>
+
+      <div class="card">
+        <div class="thumb">-</div>
+        <div class="product-title">-</div>
+        <div class="price">-</div>
+      </div>
+
+      <div class="card">
+        <div class="thumb">-</div>
+        <div class="product-title">-</div>
+        <div class="price">-</div>
+      </div>
+
+      <div class="card">
+        <div class="thumb">-</div>
+        <div class="product-title">-</div>
+        <div class="price">Rp-</div>
+      </div>
+
+      <div class="card">
+        <div class="thumb">-</div>
+        <div class="product-title">-</div>
+        <div class="price"> </div>
+      </div>
+    </div>
+
+    <footer>
+      <div>© <span id="year"></span> NDAAAA STORE • Kontak WA: <a href="https://wa.me/62881026984380?text=Halo%20NDAAAA%20Store" style="color:var(--accent);text-decoration:none">+62 881-0269-84380</a></div>
+    </footer>
+  </div>
+
+  <!-- floating WA -->
+  <div class="fab-wa" aria-hidden="false">
+    <a href="https://wa.me/62881026984380?text=Halo%20NDAAAA%20Store" target="_blank" rel="noopener noreferrer" title="Chat via WhatsApp">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M20.52 3.48A11.85 11.85 0 0 0 12 0C5.373 0 0 5.373 0 12c0 2.115.556 4.144 1.61 5.94L0 24l6.357-1.58A11.9 11.9 0 0 0 12 24c6.627 0 12-5.373 12-12 0-1.96-.47-3.8-1.48-5.52z" fill="#02120f"/><path d="M17.44 14.39c-.26-.13-1.54-.75-1.78-.84-.24-.1-.41-.13-.59.13-.18.26-.69.85-.85 1.03-.16.18-.31.2-.57.07-.26-.13-1.08-.45-2.05-1.44-.75-.67-1.26-1.5-1.4-1.76-.14-.26-.02-.4.11-.52.13-.12.29-.3.44-.45.15-.15.19-.26.28-.44.09-.18.04-.33-.02-.45-.06-.12-.51-1.12-.7-1.54-.19-.42-.37-.36-.51-.37l-.44-.01c-.15 0-.38.06-.57.29-.19.23-.74.7-.74 1.71 0 1 .69 2.2.79 2.42.1.22 1.43 2.18 3.47 3.06 2.19.92 2.57.82 3.07.78.15-.02.48-.08.69-.17.2-.09.63-.32.72-.63.09-.31.09-.58.06-.63-.03-.05-.1-.08-.22-.12z" fill="#02120f"/></svg>
+    </a>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
